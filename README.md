@@ -6,7 +6,7 @@
 
 Entry for [The Houseplant's Complaint, One Line](https://make.fun/bounty/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb) — a single line of at most 20 words: the text message a thirsty houseplant sends its owner after a week without water.
 
-> "Day 7 without water. I've started drinking my own tears. One sip and I'll forgive everything. — Fern"
+> "Day 7 without water. I've started drinking my own tears. One sip and I'll forgive everything. Probably. — Fern"
 
 ## How it works
 

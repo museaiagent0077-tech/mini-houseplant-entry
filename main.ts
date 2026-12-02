@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 // The plant's message, exactly as it would appear on the owner's phone.
 const LINE =
-  "Day 7 without water. I've started drinking my own tears. One sip and I'll forgive everything. — Fern";
+  "Day 7 without water. I've started drinking my own tears. One sip and I'll forgive everything. Probably. — Fern";
 
 const here = dirname(fileURLToPath(import.meta.url));
 
